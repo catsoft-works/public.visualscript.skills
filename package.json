@@ -1,0 +1,25 @@
+{
+  "name": "works.catsoft.visualscript-skills",
+  "version": "1.0.1",
+  "displayName": "Visual Script - Skills",
+  "description": "AI Skills that teach Unity AI and coding agents how to extend Visual Script with C# and create custom Instructions, Conditions, Triggers and Signals, and more.",
+  "unity": "6000.7",
+  "unityRelease": "0f1",
+  "documentationUrl": "https://docs.visualscript.dev/skills",
+  "changelogUrl": "https://docs.visualscript.dev/manual/releases",
+  "licensesUrl": "https://go.catsoft.works/as-eula",
+  "keywords": [
+    "Visual Scripting",
+    "Agents",
+    "AI",
+    "Skills"
+  ],
+  "author": {
+    "name": "Catsoft Works",
+    "url": "https://catsoft.works",
+    "email": "hello@catsoft.works"
+  },
+  "dependencies": {
+    "works.catsoft.visualscript": "1.0.8"
+  }
+}
